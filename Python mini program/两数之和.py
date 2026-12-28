@@ -1,2 +1,2 @@
-a,b = map(float,int(input("请输入两个数字，并用一个空格分隔")).split())
-print(a+"与"+b+"之和为"+a+b)
+a,b = map(int,input("请输入两个数字，并用一个空格分隔").split())
+print(str(a) + "与" + str(b) + "之和为" + str(a + b))
